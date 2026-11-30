@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:36:34.464146+00:00",
+  "generated_at": "2026-11-30T08:31:58.916815+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -10436,8 +10436,8 @@
           "id": 580616,
           "name": "(14004) Córdoba - 6 Calle Historiador Manuel Salcines",
           "category": "Parking lot day/night",
-          "rating": 3.88,
-          "num_reviews": 8,
+          "rating": 3.89,
+          "num_reviews": 9,
           "distance_km": 1.9,
           "price": "free",
           "amenities": null,
