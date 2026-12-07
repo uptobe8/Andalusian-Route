@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:36:32.018077+00:00",
+  "generated_at": "2026-12-07T08:22:18.863088+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -321,21 +321,6 @@
           "amenities": "point_eau",
           "location": "Granada, Spain",
           "url": "https://park4night.com/es/place/306234",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 282199,
-          "name": "(18210) Estación de Servicio, con vaciado y llenado de aguas",
-          "category": "Service area (water/dump)",
-          "rating": 4.83,
-          "num_reviews": 218,
-          "distance_km": 5.4,
-          "price": "free",
-          "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, lavage, gpl, donnees_mobile",
-          "location": "Peligros, Spain",
-          "url": "https://park4night.com/es/place/282199",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -756,6 +741,21 @@
           "amenities": null,
           "location": "Granada, Spain",
           "url": "https://park4night.com/es/place/296766",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 307670,
+          "name": "(18011) Granada - 12 Calle Tibonidas",
+          "category": "Parking lot day only",
+          "rating": 4.0,
+          "num_reviews": 3,
+          "distance_km": 2.0,
+          "price": "free",
+          "amenities": null,
+          "location": "Granada, Spain",
+          "url": "https://park4night.com/es/place/307670",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -1904,6 +1904,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 653089,
+          "name": "(29004) Málaga - Avenida Manuel Alvar",
+          "category": "Parking lot day/night",
+          "rating": 4.15,
+          "num_reviews": 20,
+          "distance_km": 5.7,
+          "price": "free",
+          "amenities": null,
+          "location": "Málaga, Spain",
+          "url": "https://park4night.com/es/place/653089",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 480018,
           "name": "(29006) Málaga - 17 Calle Alcalde Antonio Verdejo",
           "category": "Parking lot day/night",
@@ -1929,21 +1944,6 @@
           "amenities": "poubelle",
           "location": "Málaga, Spain",
           "url": "https://park4night.com/es/place/459116",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 653089,
-          "name": "(29004) Málaga - Avenida Manuel Alvar",
-          "category": "Parking lot day/night",
-          "rating": 4.11,
-          "num_reviews": 19,
-          "distance_km": 5.7,
-          "price": "free",
-          "amenities": null,
-          "location": "Málaga, Spain",
-          "url": "https://park4night.com/es/place/653089",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -2189,6 +2189,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 485929,
+          "name": "(29004) Area de autocaravanas Parking Rivera",
+          "category": "Motorhome area",
+          "rating": 3.83,
+          "num_reviews": 201,
+          "distance_km": 6.5,
+          "price": "free",
+          "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, electricite, wifi, laverie, gaz, donnees_mobile",
+          "location": "Málaga, Spain",
+          "url": "https://park4night.com/es/place/485929",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 476455,
           "name": "(29193) Málaga -",
           "category": "Surrounded by nature",
@@ -2199,21 +2214,6 @@
           "amenities": null,
           "location": "Málaga, Spain",
           "url": "https://park4night.com/es/place/476455",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 485929,
-          "name": "(29004) Area de autocaravanas Parking Rivera",
-          "category": "Motorhome area",
-          "rating": 3.82,
-          "num_reviews": 200,
-          "distance_km": 6.5,
-          "price": "free",
-          "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, electricite, wifi, laverie, gaz, donnees_mobile",
-          "location": "Málaga, Spain",
-          "url": "https://park4night.com/es/place/485929",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -2711,8 +2711,8 @@
           "id": 556964,
           "name": "(29400) Ronda - 16 Partido Rural Navares y Tejares",
           "category": "Parking lot day/night",
-          "rating": 4.31,
-          "num_reviews": 95,
+          "rating": 4.3,
+          "num_reviews": 96,
           "distance_km": 0.6,
           "price": "free",
           "amenities": null,
@@ -10892,6 +10892,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 664652,
+          "name": "(23008) Jaén - Rda. de la Misericordia",
+          "category": "Parking lot day/night",
+          "rating": 3.5,
+          "num_reviews": 2,
+          "distance_km": 0.7,
+          "price": "free",
+          "amenities": null,
+          "location": "Jaén, Spain",
+          "url": "https://park4night.com/es/place/664652",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 484588,
           "name": "(23009) Jaén - 6 Calle Principado de Asturias",
           "category": "Parking lot day/night",
@@ -11067,21 +11082,6 @@
           "amenities": "point_eau, eau_noire, eau_usee",
           "location": "La Guardia de Jaén, Spain",
           "url": "https://park4night.com/es/place/657941",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 664652,
-          "name": "(23008) Jaén - Rda. de la Misericordia",
-          "category": "Parking lot day/night",
-          "rating": 2.0,
-          "num_reviews": 1,
-          "distance_km": 0.7,
-          "price": "free",
-          "amenities": null,
-          "location": "Jaén, Spain",
-          "url": "https://park4night.com/es/place/664652",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
