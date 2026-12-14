@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:45:45.353998+00:00",
+  "generated_at": "2026-12-14T14:17:08.206546+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -1295,6 +1295,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 728602,
+          "name": "(29793) Torrox - Avenida El Peñoncillo",
+          "category": "Parking lot day/night",
+          "rating": 4.0,
+          "num_reviews": 11,
+          "distance_km": 6.4,
+          "price": "free",
+          "amenities": "point_eau, poubelle, douche, boulangerie",
+          "location": "Torrox, Spain",
+          "url": "https://park4night.com/es/place/728602",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 651701,
           "name": "(29793) Torrox - Avenida El Peñoncillo",
           "category": "Parking lot day/night",
@@ -1320,21 +1335,6 @@
           "amenities": "animaux, poubelle, wc_public, boulangerie",
           "location": "Frigiliana, Spain",
           "url": "https://park4night.com/es/place/102740",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 728602,
-          "name": "(29793) Torrox - Avenida El Peñoncillo",
-          "category": "Parking lot day/night",
-          "rating": 3.9,
-          "num_reviews": 10,
-          "distance_km": 6.4,
-          "price": "free",
-          "amenities": "point_eau, poubelle, douche, boulangerie",
-          "location": "Torrox, Spain",
-          "url": "https://park4night.com/es/place/728602",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -1814,6 +1814,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 559855,
+          "name": "(29004) Málaga - 24 Calle Ciro Alegría",
+          "category": "Service area (water/dump)",
+          "rating": 4.25,
+          "num_reviews": 55,
+          "distance_km": 5.9,
+          "price": "free",
+          "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, electricite, donnees_mobile",
+          "location": "Málaga, Spain",
+          "url": "https://park4night.com/es/place/559855",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 420439,
           "name": "(29013) Área autocaravanas Minilla Malaga centro",
           "category": "Motorhome area (private)",
@@ -1824,21 +1839,6 @@
           "amenities": "animaux, point_eau, eau_noire, eau_usee, wc_public, douche, electricite, laverie",
           "location": "Málaga, Spain",
           "url": "https://park4night.com/es/place/420439",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 559855,
-          "name": "(29004) Málaga - 24 Calle Ciro Alegría",
-          "category": "Service area (water/dump)",
-          "rating": 4.24,
-          "num_reviews": 54,
-          "distance_km": 5.9,
-          "price": "free",
-          "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, electricite, donnees_mobile",
-          "location": "Málaga, Spain",
-          "url": "https://park4night.com/es/place/559855",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -2114,21 +2114,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 459116,
-          "name": "(29016) Málaga - 65 Calle Apamares",
-          "category": "Parking lot day/night",
-          "rating": 3.95,
-          "num_reviews": 19,
-          "distance_km": 1.5,
-          "price": "free",
-          "amenities": "poubelle",
-          "location": "Málaga, Spain",
-          "url": "https://park4night.com/es/place/459116",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 386964,
           "name": "(29016) Málaga - Cam. de Gibralfaro",
           "category": "Parking lot day only",
@@ -2274,6 +2259,21 @@
           "amenities": "animaux, poubelle",
           "location": "Málaga, Spain",
           "url": "https://park4night.com/es/place/307108",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 501024,
+          "name": "(29140) Churriana - 30 Desconocido",
+          "category": "Service area (water/dump)",
+          "rating": 3.75,
+          "num_reviews": 8,
+          "distance_km": 9.4,
+          "price": "free",
+          "amenities": "wc_public, boulangerie, laverie, gaz, lavage, gpl",
+          "location": "Churriana, Spain",
+          "url": "https://park4night.com/es/place/501024",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -3896,21 +3896,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 689577,
-          "name": "(11380) Tarifa -",
-          "category": "Parking lot day/night",
-          "rating": 4.57,
-          "num_reviews": 7,
-          "distance_km": 0.6,
-          "price": "free",
-          "amenities": null,
-          "location": "Tarifa, Spain",
-          "url": "https://park4night.com/es/place/689577",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 547796,
           "name": "(11391) Bolonia - CA-8202",
           "category": "Parking lot day only",
@@ -3951,6 +3936,21 @@
           "amenities": "donnees_mobile",
           "location": "Cañada de la Jara, Spain",
           "url": "https://park4night.com/es/place/544529",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 689577,
+          "name": "(11380) Tarifa -",
+          "category": "Parking lot day/night",
+          "rating": 4.38,
+          "num_reviews": 8,
+          "distance_km": 0.6,
+          "price": "free",
+          "amenities": null,
+          "location": "Tarifa, Spain",
+          "url": "https://park4night.com/es/place/689577",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -8115,7 +8115,7 @@
           "name": "(11002) Cádiz - 5A Calle Campo de las Balas",
           "category": "Parking lot day/night",
           "rating": 4.0,
-          "num_reviews": 554,
+          "num_reviews": 555,
           "distance_km": 1.9,
           "price": "free",
           "amenities": "animaux, poubelle, donnees_mobile",
@@ -8900,6 +8900,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 564868,
+          "name": "(11408) Jerez de la Frontera - S.N Calle Cuatro Caminos",
+          "category": "Service area (water/dump)",
+          "rating": 3.5,
+          "num_reviews": 2,
+          "distance_km": 1.9,
+          "price": "free",
+          "amenities": "caravaneige, animaux, point_eau, poubelle, wc_public, boulangerie, gaz, donnees_mobile",
+          "location": "Jerez de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/564868",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 665189,
           "name": "(11591) Jerez -",
           "category": "Parking lot day/night",
@@ -9090,21 +9105,6 @@
           "amenities": null,
           "location": "Jerez de la Frontera, Spain",
           "url": "https://park4night.com/es/place/304589",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 69329,
-          "name": "(11406) Jerez de la Frontera - 20 Calle Guadalmedina",
-          "category": "Parking lot day/night",
-          "rating": 3.2,
-          "num_reviews": 15,
-          "distance_km": 2.7,
-          "price": "free",
-          "amenities": "animaux, poubelle, boulangerie",
-          "location": "Jerez de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/69329",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -10227,7 +10227,7 @@
           "name": "(14193) Camper Park Medina Azahara",
           "category": "Motorhome area (private)",
           "rating": 4.1,
-          "num_reviews": 793,
+          "num_reviews": 794,
           "distance_km": 7.0,
           "price": "free",
           "amenities": "animaux, point_eau, eau_noire, eau_usee, wc_public, boulangerie, electricite",
