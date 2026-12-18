@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:53:22.565923+00:00",
+  "generated_at": "2026-12-18T22:04:14.110200+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -9809,21 +9809,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 49865,
-          "name": "(41011) Sevilla - 14 Avenida Blas Infante",
-          "category": "Parking lot day/night",
-          "rating": 3.64,
-          "num_reviews": 133,
-          "distance_km": 2.9,
-          "price": "free",
-          "amenities": null,
-          "location": "Sevilla, Spain",
-          "url": "https://park4night.com/es/place/49865",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 647826,
           "name": "(41016) Seville - Calle Ulpiano Blanco 81",
           "category": "Motorhome area (private)",
@@ -9834,6 +9819,21 @@
           "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, electricite, wifi",
           "location": "Seville, Spain",
           "url": "https://park4night.com/es/place/647826",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 49865,
+          "name": "(41011) Sevilla - 14 Avenida Blas Infante",
+          "category": "Parking lot day/night",
+          "rating": 3.63,
+          "num_reviews": 134,
+          "distance_km": 2.9,
+          "price": "free",
+          "amenities": null,
+          "location": "Sevilla, Spain",
+          "url": "https://park4night.com/es/place/49865",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
