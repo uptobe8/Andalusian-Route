@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:19:51.107277+00:00",
+  "generated_at": "2026-12-19T12:19:15.681230+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -1235,6 +1235,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 728602,
+          "name": "(29793) Torrox - Avenida El Peñoncillo",
+          "category": "Parking lot day/night",
+          "rating": 4.08,
+          "num_reviews": 12,
+          "distance_km": 6.4,
+          "price": "free",
+          "amenities": "point_eau, poubelle, douche, boulangerie",
+          "location": "Torrox, Spain",
+          "url": "https://park4night.com/es/place/728602",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 652598,
           "name": "(NERJA) Nerja - Unnamed Road",
           "category": "Service area (water/dump)",
@@ -1290,21 +1305,6 @@
           "amenities": "animaux, poubelle, douche",
           "location": "Nerja, Spain",
           "url": "https://park4night.com/es/place/368453",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 728602,
-          "name": "(29793) Torrox - Avenida El Peñoncillo",
-          "category": "Parking lot day/night",
-          "rating": 4.0,
-          "num_reviews": 11,
-          "distance_km": 6.4,
-          "price": "free",
-          "amenities": "point_eau, poubelle, douche, boulangerie",
-          "location": "Torrox, Spain",
-          "url": "https://park4night.com/es/place/728602",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -2783,21 +2783,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 552868,
-          "name": "(29400) Ronda - 24 Carretera Camino de los Molinos",
-          "category": "Parking lot day/night",
-          "rating": 4.06,
-          "num_reviews": 90,
-          "distance_km": 1.3,
-          "price": "free",
-          "amenities": null,
-          "location": "Ronda, Spain",
-          "url": "https://park4night.com/es/place/552868",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 68910,
           "name": "(29462) Júzcar - Camino de Pujerra",
           "category": "Parking lot day/night",
@@ -2808,6 +2793,21 @@
           "amenities": "animaux, point_eau, poubelle, wc_public",
           "location": "Júzcar, Spain",
           "url": "https://park4night.com/es/place/68910",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 552868,
+          "name": "(29400) Ronda - 24 Carretera Camino de los Molinos",
+          "category": "Parking lot day/night",
+          "rating": 4.03,
+          "num_reviews": 91,
+          "distance_km": 1.3,
+          "price": "free",
+          "amenities": null,
+          "location": "Ronda, Spain",
+          "url": "https://park4night.com/es/place/552868",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -3291,7 +3291,7 @@
           "name": "(11380) Tarifa - Ctra. Cádiz-Málaga",
           "category": "Parking lot day/night",
           "rating": 4.06,
-          "num_reviews": 335,
+          "num_reviews": 336,
           "distance_km": 0.9,
           "price": "free",
           "amenities": "caravaneige, animaux, poubelle, wc_public, douche, boulangerie, laverie, gpl, donnees_mobile",
@@ -3396,7 +3396,7 @@
           "name": "(11380) Camping TAIGA Tarifa Valdevaqueros",
           "category": "Camping",
           "rating": 3.81,
-          "num_reviews": 185,
+          "num_reviews": 186,
           "distance_km": 9.2,
           "price": "free",
           "amenities": "caravaneige, animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, boulangerie, electricite, wifi, piscine, laverie, lavage",
@@ -4185,7 +4185,7 @@
           "name": "(11380) Camping TAIGA Tarifa Valdevaqueros",
           "category": "Camping",
           "rating": 3.81,
-          "num_reviews": 185,
+          "num_reviews": 186,
           "distance_km": 7.3,
           "price": "free",
           "amenities": "caravaneige, animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, boulangerie, electricite, wifi, piscine, laverie, lavage",
@@ -5105,6 +5105,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 136526,
+          "name": "(11149) Conil de la Frontera - CA-4202",
+          "category": "Parking lot day/night",
+          "rating": 4.04,
+          "num_reviews": 128,
+          "distance_km": 5.9,
+          "price": "free",
+          "amenities": "donnees_mobile",
+          "location": "Conil de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/136526",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 98432,
           "name": "(11140) Conil de la Frontera - 5Z Avenida de la Música",
           "category": "Parking lot day/night",
@@ -5115,21 +5130,6 @@
           "amenities": "poubelle",
           "location": "Conil de la Frontera, Spain",
           "url": "https://park4night.com/es/place/98432",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 136526,
-          "name": "(11149) Conil de la Frontera - CA-4202",
-          "category": "Parking lot day/night",
-          "rating": 4.03,
-          "num_reviews": 127,
-          "distance_km": 5.9,
-          "price": "free",
-          "amenities": "donnees_mobile",
-          "location": "Conil de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/136526",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -5774,6 +5774,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 136526,
+          "name": "(11149) Conil de la Frontera - CA-4202",
+          "category": "Parking lot day/night",
+          "rating": 4.04,
+          "num_reviews": 128,
+          "distance_km": 11.6,
+          "price": "free",
+          "amenities": "donnees_mobile",
+          "location": "Conil de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/136526",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 202230,
           "name": "(11160) Barbate - 36 Calle Luis Braille",
           "category": "Parking lot day only",
@@ -5799,21 +5814,6 @@
           "amenities": "poubelle",
           "location": "Conil de la Frontera, Spain",
           "url": "https://park4night.com/es/place/98432",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 136526,
-          "name": "(11149) Conil de la Frontera - CA-4202",
-          "category": "Parking lot day/night",
-          "rating": 4.03,
-          "num_reviews": 127,
-          "distance_km": 11.6,
-          "price": "free",
-          "amenities": "donnees_mobile",
-          "location": "Conil de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/136526",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -7352,21 +7352,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 652581,
-          "name": "(11190) Benalup-Casas Viejas - Carretera Benalup-Vejer",
-          "category": "Parking lot day/night",
-          "rating": 4.0,
-          "num_reviews": 2,
-          "distance_km": 12.2,
-          "price": "free",
-          "amenities": null,
-          "location": "Benalup-Casas Viejas, Spain",
-          "url": "https://park4night.com/es/place/652581",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 43163,
           "name": "(11149) Camping La Rosaleda",
           "category": "Camping",
@@ -7587,6 +7572,21 @@
           "amenities": null,
           "location": "Conil de la Frontera, Spain",
           "url": "https://park4night.com/es/place/99502",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 68387,
+          "name": "(11150) Vejer de la Frontera - 1881 Santa Lucía",
+          "category": "Parking lot day/night",
+          "rating": 3.61,
+          "num_reviews": 23,
+          "distance_km": 1.8,
+          "price": "free",
+          "amenities": null,
+          "location": "Vejer de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/68387",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -9374,6 +9374,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 734167,
+          "name": "(41001) Seville - Plaza Nueva",
+          "category": "Free motorhome area",
+          "rating": 4.0,
+          "num_reviews": 1,
+          "distance_km": 1.0,
+          "price": "free",
+          "amenities": "point_eau, eau_noire, electricite",
+          "location": "Seville, Spain",
+          "url": "https://park4night.com/es/place/734167",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 647773,
           "name": "(41005) Seville - Calle Felipe II",
           "category": "Service area (water/dump)",
@@ -9474,21 +9489,6 @@
           "amenities": null,
           "location": "San Juan de Aznalfarache, Spain",
           "url": "https://park4night.com/es/place/493440",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 332833,
-          "name": "(41920) San Juan de Aznalfarache - 48 Avenida de Coria",
-          "category": "Parking lot day/night",
-          "rating": 4.0,
-          "num_reviews": 2,
-          "distance_km": 5.0,
-          "price": "free",
-          "amenities": null,
-          "location": "San Juan de Aznalfarache, Spain",
-          "url": "https://park4night.com/es/place/332833",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
