@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:09:46.208727+00:00",
+  "generated_at": "2026-12-20T12:26:40.705153+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -2177,8 +2177,8 @@
           "id": 487531,
           "name": "(29013) RV/Motorhome Park Málaga City –3.5 km's to city cent",
           "category": "Motorhome area (private)",
-          "rating": 3.85,
-          "num_reviews": 163,
+          "rating": 3.84,
+          "num_reviews": 164,
           "distance_km": 3.3,
           "price": "free",
           "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, electricite, wifi, laverie",
@@ -3896,6 +3896,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 320139,
+          "name": "(11393) Tarifa - 2 Carretera de Atlanterra",
+          "category": "Parking lot day/night",
+          "rating": 4.57,
+          "num_reviews": 7,
+          "distance_km": 7.0,
+          "price": "free",
+          "amenities": "poubelle",
+          "location": "Tarifa, Spain",
+          "url": "https://park4night.com/es/place/320139",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 547796,
           "name": "(11391) Bolonia - CA-8202",
           "category": "Parking lot day only",
@@ -3906,21 +3921,6 @@
           "amenities": null,
           "location": "Bolonia, Spain",
           "url": "https://park4night.com/es/place/547796",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 320139,
-          "name": "(11393) Tarifa - 2 Carretera de Atlanterra",
-          "category": "Parking lot day/night",
-          "rating": 4.5,
-          "num_reviews": 6,
-          "distance_km": 7.0,
-          "price": "free",
-          "amenities": "poubelle",
-          "location": "Tarifa, Spain",
-          "url": "https://park4night.com/es/place/320139",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -6773,21 +6773,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 513997,
-          "name": "(11159) The Van Spot",
-          "category": "Motorhome area (private)",
-          "rating": 3.57,
-          "num_reviews": 67,
-          "distance_km": 5.8,
-          "price": "free",
-          "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, boulangerie, electricite, wifi",
-          "location": "Vejer de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/513997",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 30091,
           "name": "(11150) Camping Vejer",
           "category": "Camping",
@@ -6828,6 +6813,21 @@
           "amenities": null,
           "location": "Vejer de la Frontera, Spain",
           "url": "https://park4night.com/es/place/39484",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 513997,
+          "name": "(11159) The Van Spot",
+          "category": "Motorhome area (private)",
+          "rating": 3.53,
+          "num_reviews": 68,
+          "distance_km": 5.8,
+          "price": "free",
+          "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, boulangerie, electricite, wifi",
+          "location": "Vejer de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/513997",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -13394,6 +13394,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 450850,
+          "name": "(18697) Almuñécar - 5 Plaza Manuel Rodríguez el Ruso",
+          "category": "Service area (water/dump)",
+          "rating": 3.67,
+          "num_reviews": 3,
+          "distance_km": 4.3,
+          "price": "free",
+          "amenities": "point_eau",
+          "location": "Almuñécar, Spain",
+          "url": "https://park4night.com/es/place/450850",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 664820,
           "name": "(18697) Almuñécar - Calle Contraviesa",
           "category": "Parking lot day/night",
@@ -13499,21 +13514,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 450850,
-          "name": "(18697) Almuñécar - 5 Plaza Manuel Rodríguez el Ruso",
-          "category": "Service area (water/dump)",
-          "rating": 3.5,
-          "num_reviews": 2,
-          "distance_km": 4.3,
-          "price": "free",
-          "amenities": "point_eau",
-          "location": "Almuñécar, Spain",
-          "url": "https://park4night.com/es/place/450850",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 444466,
           "name": "(18680) Velilla-Taramay - Carr. de Almería",
           "category": "Parking lot day/night",
@@ -13532,8 +13532,8 @@
           "id": 67172,
           "name": "(18690) Camping Cerro Gordo",
           "category": "Camping",
-          "rating": 3.49,
-          "num_reviews": 109,
+          "rating": 3.5,
+          "num_reviews": 110,
           "distance_km": 5.6,
           "price": "free",
           "amenities": "caravaneige, animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, electricite, laverie, gaz, donnees_mobile",
