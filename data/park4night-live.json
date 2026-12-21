@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:40:15.188991+00:00",
+  "generated_at": "2026-12-21T05:46:51.189460+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -2159,21 +2159,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 570234,
-          "name": "(29004) Málaga - 7 Calle Villanueva de Tapia",
-          "category": "Parking lot day/night",
-          "rating": 3.88,
-          "num_reviews": 8,
-          "distance_km": 4.8,
-          "price": "free",
-          "amenities": "animaux, poubelle, boulangerie",
-          "location": "Málaga, Spain",
-          "url": "https://park4night.com/es/place/570234",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 487531,
           "name": "(29013) RV/Motorhome Park Málaga City –3.5 km's to city cent",
           "category": "Motorhome area (private)",
@@ -2274,6 +2259,21 @@
           "amenities": "wc_public, boulangerie, laverie, gaz, lavage, gpl",
           "location": "Churriana, Spain",
           "url": "https://park4night.com/es/place/501024",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 313904,
+          "name": "(29004) Málaga - C. Hermanos Lumiere",
+          "category": "Parking lot day/night",
+          "rating": 3.73,
+          "num_reviews": 11,
+          "distance_km": 4.9,
+          "price": "free",
+          "amenities": null,
+          "location": "Málaga, Spain",
+          "url": "https://park4night.com/es/place/313904",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
