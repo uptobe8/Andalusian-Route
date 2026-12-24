@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:03:23.908310+00:00",
+  "generated_at": "2026-12-24T06:13:58.794186+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -5210,21 +5210,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 469316,
-          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
-          "category": "Parking lot day/night",
-          "rating": 3.85,
-          "num_reviews": 20,
-          "distance_km": 0.4,
-          "price": "free",
-          "amenities": "donnees_mobile",
-          "location": "Conil de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/469316",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 341771,
           "name": "(11139) Chiclana de la Frontera, Andalusia - 5D Avenida Octa",
           "category": "Parking lot day/night",
@@ -5295,6 +5280,21 @@
           "amenities": "laverie",
           "location": "Conil de la Frontera, Spain",
           "url": "https://park4night.com/es/place/296802",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 469316,
+          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
+          "category": "Parking lot day/night",
+          "rating": 3.71,
+          "num_reviews": 21,
+          "distance_km": 0.4,
+          "price": "free",
+          "amenities": "donnees_mobile",
+          "location": "Conil de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/469316",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -5879,21 +5879,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 469316,
-          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
-          "category": "Parking lot day/night",
-          "rating": 3.85,
-          "num_reviews": 20,
-          "distance_km": 6.7,
-          "price": "free",
-          "amenities": "donnees_mobile",
-          "location": "Conil de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/469316",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 321101,
           "name": "(11159) Barbate - 264 Calle Poniente",
           "category": "Parking lot day only",
@@ -5949,6 +5934,21 @@
           "amenities": "laverie",
           "location": "Conil de la Frontera, Spain",
           "url": "https://park4night.com/es/place/296802",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 469316,
+          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
+          "category": "Parking lot day/night",
+          "rating": 3.71,
+          "num_reviews": 21,
+          "distance_km": 6.7,
+          "price": "free",
+          "amenities": "donnees_mobile",
+          "location": "Conil de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/469316",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -6533,21 +6533,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 469316,
-          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
-          "category": "Parking lot day/night",
-          "rating": 3.85,
-          "num_reviews": 20,
-          "distance_km": 12.8,
-          "price": "free",
-          "amenities": "donnees_mobile",
-          "location": "Conil de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/469316",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 321101,
           "name": "(11159) Barbate - 264 Calle Poniente",
           "category": "Parking lot day only",
@@ -6648,6 +6633,21 @@
           "amenities": null,
           "location": "Vejer de la Frontera, Spain",
           "url": "https://park4night.com/es/place/45966",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 469316,
+          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
+          "category": "Parking lot day/night",
+          "rating": 3.71,
+          "num_reviews": 21,
+          "distance_km": 12.8,
+          "price": "free",
+          "amenities": "donnees_mobile",
+          "location": "Conil de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/469316",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -7367,21 +7367,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 469316,
-          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
-          "category": "Parking lot day/night",
-          "rating": 3.85,
-          "num_reviews": 20,
-          "distance_km": 11.6,
-          "price": "free",
-          "amenities": "donnees_mobile",
-          "location": "Conil de la Frontera, Spain",
-          "url": "https://park4night.com/es/place/469316",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 22709,
           "name": "(11150) Barbate - Unnamed Road",
           "category": "Picnic area",
@@ -7482,6 +7467,21 @@
           "amenities": null,
           "location": "Vejer de la Frontera, Spain",
           "url": "https://park4night.com/es/place/401701",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 469316,
+          "name": "(11140) Conil de la Frontera - 4 Calle la Rotonda",
+          "category": "Parking lot day/night",
+          "rating": 3.71,
+          "num_reviews": 21,
+          "distance_km": 11.6,
+          "price": "free",
+          "amenities": "donnees_mobile",
+          "location": "Conil de la Frontera, Spain",
+          "url": "https://park4night.com/es/place/469316",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
