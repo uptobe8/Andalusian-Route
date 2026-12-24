@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:13:58.794186+00:00",
+  "generated_at": "2026-12-24T14:02:18.953939+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -11895,10 +11895,10 @@
           "name": "(04130) El Alquián - A7",
           "category": "Rest area",
           "rating": 3.91,
-          "num_reviews": 163,
+          "num_reviews": 164,
           "distance_km": 12.1,
           "price": "free",
-          "amenities": "point_eau, eau_noire, eau_usee, poubelle, wc_public, boulangerie, gaz, lavage",
+          "amenities": "point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, boulangerie, gaz, lavage",
           "location": "El Alquián, Spain",
           "url": "https://park4night.com/es/place/40163",
           "photo": null,
@@ -12560,21 +12560,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 45014,
-          "name": "(21819) La Rábida - 102 Urbanizacion Rabida Urbanizacion",
-          "category": "Parking lot day/night",
-          "rating": 4.01,
-          "num_reviews": 209,
-          "distance_km": 5.9,
-          "price": "free",
-          "amenities": "poubelle, wc_public, donnees_mobile",
-          "location": "La Rábida, Spain",
-          "url": "https://park4night.com/es/place/45014",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 571960,
           "name": "(21007) Huelva - 23 Calle Alanís de la Sierra",
           "category": "Service area (water/dump)",
@@ -12645,6 +12630,21 @@
           "amenities": "poubelle",
           "location": "Corrales, Spain",
           "url": "https://park4night.com/es/place/522350",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 45014,
+          "name": "(21819) La Rábida - 102 Urbanizacion Rabida Urbanizacion",
+          "category": "Parking lot day/night",
+          "rating": 4.0,
+          "num_reviews": 210,
+          "distance_km": 5.9,
+          "price": "free",
+          "amenities": "poubelle, wc_public, donnees_mobile",
+          "location": "La Rábida, Spain",
+          "url": "https://park4night.com/es/place/45014",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -13049,6 +13049,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 574619,
+          "name": "(18680) Oasisss Tropical Fruit Farm Salobreña",
+          "category": "On the farm",
+          "rating": 4.73,
+          "num_reviews": 41,
+          "distance_km": 10.3,
+          "price": "free",
+          "amenities": "point_eau, eau_noire, wc_public, douche, electricite",
+          "location": "Salobreña, Spain",
+          "url": "https://park4night.com/es/place/574619",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 656843,
           "name": "(18697) Almuñécar - Calle Ctra. de la Playa",
           "category": "Parking lot day/night",
@@ -13059,21 +13074,6 @@
           "amenities": null,
           "location": "Almuñécar, Spain",
           "url": "https://park4night.com/es/place/656843",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 574619,
-          "name": "(18680) Oasisss Tropical Fruit Farm Salobreña",
-          "category": "On the farm",
-          "rating": 4.64,
-          "num_reviews": 42,
-          "distance_km": 10.3,
-          "price": "free",
-          "amenities": "point_eau, eau_noire, wc_public, douche, electricite",
-          "location": "Salobreña, Spain",
-          "url": "https://park4night.com/es/place/574619",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
