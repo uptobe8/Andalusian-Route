@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:12:08.073624+00:00",
+  "generated_at": "2026-12-25T13:56:06.181523+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -2532,7 +2532,7 @@
           "name": "(29400) Camping El Sur",
           "category": "Camping",
           "rating": 4.63,
-          "num_reviews": 533,
+          "num_reviews": 534,
           "distance_km": 2.9,
           "price": "free",
           "amenities": "animaux, point_eau, eau_noire, eau_usee, poubelle, wc_public, douche, boulangerie, electricite, wifi, piscine, laverie, donnees_mobile",
@@ -9194,21 +9194,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 730618,
-          "name": "(41080) Seville - Calle Juan de Castellanos",
-          "category": "Parking lot day/night",
-          "rating": 5.0,
-          "num_reviews": 5,
-          "distance_km": 2.4,
-          "price": "free",
-          "amenities": null,
-          "location": "Seville, Spain",
-          "url": "https://park4night.com/es/place/730618",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 392157,
           "name": "(41020) Sevilla - 110 Doctor Miguel Ríos Sarmiento",
           "category": "Service area (water/dump)",
@@ -9234,6 +9219,21 @@
           "amenities": "donnees_mobile",
           "location": "Seville, Spain",
           "url": "https://park4night.com/es/place/643139",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 730618,
+          "name": "(41080) Seville - Calle Juan de Castellanos",
+          "category": "Parking lot day/night",
+          "rating": 4.83,
+          "num_reviews": 6,
+          "distance_km": 2.4,
+          "price": "free",
+          "amenities": null,
+          "location": "Seville, Spain",
+          "url": "https://park4night.com/es/place/730618",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -9614,6 +9614,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 435248,
+          "name": "(41011) Sevilla - 53 Calle Ignacio Sánchez Mejías",
+          "category": "Parking lot day/night",
+          "rating": 3.79,
+          "num_reviews": 163,
+          "distance_km": 2.4,
+          "price": "free",
+          "amenities": "animaux",
+          "location": "Sevilla, Spain",
+          "url": "https://park4night.com/es/place/435248",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 479847,
           "name": "(41013) Sevilla - 2 Avenida de Chile",
           "category": "Parking lot day only",
@@ -9624,21 +9639,6 @@
           "amenities": null,
           "location": "Sevilla, Spain",
           "url": "https://park4night.com/es/place/479847",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 435248,
-          "name": "(41011) Sevilla - 53 Calle Ignacio Sánchez Mejías",
-          "category": "Parking lot day/night",
-          "rating": 3.78,
-          "num_reviews": 162,
-          "distance_km": 2.4,
-          "price": "free",
-          "amenities": "animaux",
-          "location": "Sevilla, Spain",
-          "url": "https://park4night.com/es/place/435248",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
