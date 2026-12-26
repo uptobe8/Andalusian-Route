@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:59:19.900959+00:00",
+  "generated_at": "2026-12-26T06:00:05.190833+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
