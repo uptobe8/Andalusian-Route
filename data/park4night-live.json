@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:33:32.142869+00:00",
+  "generated_at": "2026-12-29T07:15:19.684147+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -8276,6 +8276,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 651894,
+          "name": "(11007) Cádiz - Carretera de Astilleros",
+          "category": "Parking lot day only",
+          "rating": 3.8,
+          "num_reviews": 5,
+          "distance_km": 0.3,
+          "price": "free",
+          "amenities": null,
+          "location": "Cádiz, Spain",
+          "url": "https://park4night.com/es/place/651894",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 564089,
           "name": "(11500) El Puerto de Santa María - 12 Calle Carmen Valenzuel",
           "category": "Parking lot day/night",
@@ -8331,21 +8346,6 @@
           "amenities": "point_eau, eau_noire, eau_usee, poubelle, wc_public, boulangerie",
           "location": "El Puerto de Santa María, Spain",
           "url": "https://park4night.com/es/place/158639",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 397736,
-          "name": "(11011) Cádiz - Calle Adelfa",
-          "category": "Parking lot day/night",
-          "rating": 3.76,
-          "num_reviews": 25,
-          "distance_km": 4.3,
-          "price": "free",
-          "amenities": null,
-          "location": "Cádiz, Spain",
-          "url": "https://park4night.com/es/place/397736",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
