@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:37:39.770543+00:00",
+  "generated_at": "2026-12-31T06:33:08.527759+00:00",
   "source": "Beba-ai-ml/park4night-mcp via MCP stdio; automatic real guest API fallback if current MCP upstream returns 403",
   "tool": "search_places",
   "radius_km": 14.0,
@@ -2768,6 +2768,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 327655,
+          "name": "(29400) Ronda - 60 Calle Puesta de Sol",
+          "category": "Parking lot day/night",
+          "rating": 4.07,
+          "num_reviews": 45,
+          "distance_km": 0.8,
+          "price": "free",
+          "amenities": "poubelle",
+          "location": "Ronda, Spain",
+          "url": "https://park4night.com/es/place/327655",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 480571,
           "name": "(29394) Parchite -",
           "category": "Parking lot day only",
@@ -2793,21 +2808,6 @@
           "amenities": "animaux, point_eau, poubelle, wc_public",
           "location": "Júzcar, Spain",
           "url": "https://park4night.com/es/place/68910",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 327655,
-          "name": "(29400) Ronda - 60 Calle Puesta de Sol",
-          "category": "Parking lot day/night",
-          "rating": 4.05,
-          "num_reviews": 44,
-          "distance_km": 0.8,
-          "price": "free",
-          "amenities": "poubelle",
-          "location": "Ronda, Spain",
-          "url": "https://park4night.com/es/place/327655",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -9543,7 +9543,7 @@
           "name": "(41011) Sevilla - Avenida Alfredo Kraus",
           "category": "Parking lot day/night",
           "rating": 3.87,
-          "num_reviews": 60,
+          "num_reviews": 61,
           "distance_km": 2.7,
           "price": "free",
           "amenities": "animaux, point_eau, poubelle, wc_public, wifi",
@@ -9734,21 +9734,6 @@
           "source": "Park4Night MCP"
         },
         {
-          "id": 384217,
-          "name": "(41012) Sevilla - 15 Avenida de las Razas",
-          "category": "Parking lot day/night",
-          "rating": 3.67,
-          "num_reviews": 6,
-          "distance_km": 2.5,
-          "price": "free",
-          "amenities": "poubelle, donnees_mobile",
-          "location": "Sevilla, Spain",
-          "url": "https://park4night.com/es/place/384217",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
           "id": 300932,
           "name": "(41011) Sevilla - 26 Avenida Flota de Indias",
           "category": "Service area (water/dump)",
@@ -9864,6 +9849,21 @@
           "amenities": "animaux, eau_noire, eau_usee, poubelle, wc_public, douche, electricite, wifi, piscine, laverie",
           "location": "Sevilla, Spain",
           "url": "https://park4night.com/es/place/21148",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
+          "id": 384217,
+          "name": "(41012) Sevilla - 15 Avenida de las Razas",
+          "category": "Parking lot day/night",
+          "rating": 3.57,
+          "num_reviews": 7,
+          "distance_km": 2.5,
+          "price": "free",
+          "amenities": "poubelle, donnees_mobile",
+          "location": "Sevilla, Spain",
+          "url": "https://park4night.com/es/place/384217",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -10553,6 +10553,21 @@
           "source": "Park4Night MCP"
         },
         {
+          "id": 563955,
+          "name": "(14005) Córdoba - 7A Calle José Dámaso",
+          "category": "Parking lot day/night",
+          "rating": 3.8,
+          "num_reviews": 10,
+          "distance_km": 2.0,
+          "price": "free",
+          "amenities": null,
+          "location": "Córdoba, Spain",
+          "url": "https://park4night.com/es/place/563955",
+          "photo": null,
+          "description": null,
+          "source": "Park4Night MCP"
+        },
+        {
           "id": 117053,
           "name": "(14005) Córdoba - 23A Calle Francisco Gracia Trenas",
           "category": "Parking lot day/night",
@@ -10593,21 +10608,6 @@
           "amenities": "point_eau, poubelle",
           "location": "Córdoba, Spain",
           "url": "https://park4night.com/es/place/117119",
-          "photo": null,
-          "description": null,
-          "source": "Park4Night MCP"
-        },
-        {
-          "id": 563955,
-          "name": "(14005) Córdoba - 7A Calle José Dámaso",
-          "category": "Parking lot day/night",
-          "rating": 3.67,
-          "num_reviews": 9,
-          "distance_km": 2.0,
-          "price": "free",
-          "amenities": null,
-          "location": "Córdoba, Spain",
-          "url": "https://park4night.com/es/place/563955",
           "photo": null,
           "description": null,
           "source": "Park4Night MCP"
@@ -13052,8 +13052,8 @@
           "id": 574619,
           "name": "(18680) Oasisss Tropical Fruit Farm Salobreña",
           "category": "On the farm",
-          "rating": 4.73,
-          "num_reviews": 41,
+          "rating": 4.74,
+          "num_reviews": 42,
           "distance_km": 10.3,
           "price": "free",
           "amenities": "point_eau, eau_noire, wc_public, douche, electricite",
